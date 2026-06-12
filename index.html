@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Animal Pop Deluxe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="startScreen">
+        <h1>🐶 Happy Animal Pop 🐱</h1>
+
+        <p>Tap as many animals as you can before time runs out!</p>
+
+        <button onclick="startGame()">
+            ▶ Play
+        </button>
+    </div>
+
+    <div id="gameContainer" class="hidden">
+
+        <h1>🐶 Happy Animal Pop 🐱</h1>
+
+        <div class="top-bar">
+            <div id="score">⭐ Score: 0</div>
+            <div id="timer">⏰ Time: 60</div>
+        </div>
+
+        <div id="message">
+            Pop the animals!
+        </div>
+
+        <div id="reward"></div>
+
+        <div id="game"></div>
+
+    </div>
+
+    <div id="winScreen" class="hidden">
+
+        <h2>🎉 Amazing Job! 🎉</h2>
+
+        <p id="finalScore"></p>
+
+        <button onclick="location.reload()">
+            🔄 Play Again
+        </button>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
